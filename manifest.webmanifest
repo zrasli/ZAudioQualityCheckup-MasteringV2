@@ -1,0 +1,23 @@
+{
+  "name": "ZAudioQualityCheckup-Mastering",
+  "short_name": "ZAudio QC Mastering",
+  "description": "Audio quality checkup and mastering to broadcast, radio and streaming delivery specifications with professional metering.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12100d",
+  "theme_color": "#12100d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
